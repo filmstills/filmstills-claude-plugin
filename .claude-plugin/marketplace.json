@@ -1,0 +1,17 @@
+{
+  "name": "filmstills",
+  "description": "The filmstills plugin: reference shots from real films.",
+  "owner": {
+    "name": "filmstills",
+    "email": "dev@filmstills.io",
+    "url": "https://filmstills.io"
+  },
+  "plugins": [
+    {
+      "name": "filmstills",
+      "source": "./",
+      "description": "Find reference shots from real films: by what is in the frame, by an image, by a line of dialogue.",
+      "category": "design"
+    }
+  ]
+}

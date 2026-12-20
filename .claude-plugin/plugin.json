@@ -1,0 +1,20 @@
+{
+  "name": "filmstills",
+  "displayName": "filmstills",
+  "version": "0.1.0",
+  "description": "Find reference shots from real films: by what is in the frame, by an image, by a line of dialogue. Build moodboards and shot lists, and get short clips of the shots you pick.",
+  "author": {
+    "name": "filmstills",
+    "email": "dev@filmstills.io",
+    "url": "https://filmstills.io"
+  },
+  "homepage": "https://filmstills.io/api?utm_source=claude-plugin",
+  "repository": "https://github.com/filmstills/filmstills-claude-plugin",
+  "license": "MIT",
+  "keywords": ["film", "stills", "references", "moodboard", "shot list", "storyboard", "cinematography", "video"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://filmstills.io/api?utm_source=claude-plugin",
+  "supportUrl": "https://github.com/filmstills/filmstills-claude-plugin/issues",
+  "privacyPolicyUrl": "https://filmstills.io/privacy",
+  "termsOfServiceUrl": "https://filmstills.io/terms"
+}
