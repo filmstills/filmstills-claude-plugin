@@ -28,6 +28,7 @@ A free account is enough to start.
 | An image in the chat, with no link | Look at it, describe it in words, then `search_stills` |
 | A line of dialogue | `search_dialogue` with `q`: a few exact words in English; `film` to stay in one film |
 | A shot they like from a result | `similar_stills` with its `id`: shots from other films |
+| A question who is in a shot | `get_still` with its `id` and `names: true`: the actor and the character of each face. Names have a daily limit; `faces: true` gives only where the faces are, without the limit |
 | A film whose look they want | `film_stills` with `film`, the slug: `blade-runner-2049-2017` |
 
 ## Describe one frame
@@ -47,6 +48,7 @@ Start without filters and put the look in `q`. Add one when the user asks for ex
 - `color` takes one color or two with a comma, and then the shot has both: `teal,orange`. For a mood such as "cold colors" or "pastel", use words in `q`.
 - `light: low_key` is not the same as hard or side light: those also go in `q`.
 - `faces` drops every other frame. Set it only when the user says how many people are in the shot.
+- `actor` keeps only shots where this actor is named, in `search_stills` and `film_stills`. Some plans do not have it: if the tool has no such parameter, do not promise it, search by words and check with `get_still` and `names: true`.
 - `decade` is when the film came out, not when it is set.
 - Few results? `filters_note` says which filter cost the most. Drop the ones the user did not ask for.
 
